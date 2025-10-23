@@ -3,36 +3,33 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="ama Café - Coffee Lounge & Event Space in the heart of Berlin. Enjoy artisan coffee, delicious bagels, and a sophisticated atmosphere near Brandenburg Gate.">
-    <meta name="keywords" content="cafe berlin, coffee lounge, bagels berlin, ama cafe, dorotheenstrasse, berlin mitte">
-    <meta name="author" content="ama Café">
-    <title>ama Café | Coffee Lounge & Event Space Berlin</title>
+    <meta name="description" content="ama Café - A modern café in Berlin Mitte serving delicious coffee, fresh bagels, avocado toast, and more. Visit us at Dorotheenstraße 83, 10117 Berlin.">
+    <meta name="keywords" content="ama café, berlin café, coffee berlin, bagels berlin, breakfast berlin, dorotheenstraße">
+    <title>ama Café - Modern Café in Berlin Mitte | Coffee, Bagels & More</title>
     <link rel="stylesheet" href="css/styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
 </head>
 <body>
     <!-- Navigation -->
     <nav class="navbar" id="navbar">
-        <div class="nav-container">
-            <div class="nav-logo">
-                <span class="logo-text">ama</span>
-                <span class="logo-subtitle">CAFÉ</span>
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="#home" class="logo">ama</a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#menu" class="nav-link">Menu</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
             </div>
-            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-            <ul class="nav-menu" id="navMenu">
-                <li><a href="#home" class="nav-link">Home</a></li>
-                <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#menu" class="nav-link">Menu</a></li>
-                <li><a href="#gallery" class="nav-link">Gallery</a></li>
-                <li><a href="#location" class="nav-link">Location</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
-            </ul>
         </div>
     </nav>
 
@@ -40,12 +37,9 @@
     <section id="home" class="hero">
         <div class="hero-overlay"></div>
         <div class="hero-content">
-            <h1 class="hero-title">
-                <span class="hero-title-main">ama Café</span>
-                <span class="hero-title-sub">Coffee Lounge & Event Space</span>
-            </h1>
-            <p class="hero-tagline">In the heart of Berlin</p>
-            <div class="hero-cta">
+            <h1 class="hero-title">ama Café</h1>
+            <p class="hero-subtitle">Where Every Moment Tastes Better</p>
+            <div class="hero-buttons">
                 <a href="#menu" class="btn btn-primary">Explore Menu</a>
                 <a href="#contact" class="btn btn-secondary">Visit Us</a>
             </div>
@@ -58,45 +52,48 @@
     <!-- About Section -->
     <section id="about" class="about">
         <div class="container">
-            <div class="about-grid">
-                <div class="about-content">
-                    <h2 class="section-title">Welcome to ama Café</h2>
-                    <div class="title-underline"></div>
-                    <p class="about-text">
-                        Located in the heart of Berlin, near the iconic Reichstag and Brandenburg Gate,
-                        ama Café is more than just a coffee shop – it's a sophisticated urban retreat
-                        where industrial elegance meets warm hospitality.
-                    </p>
-                    <p class="about-text">
-                        Our carefully curated space features exposed concrete architecture, warm copper
-                        accents, and ambient lighting that creates the perfect atmosphere for everything
-                        from a morning cappuccino to evening events.
-                    </p>
+            <div class="section-header">
+                <span class="section-label">Discover</span>
+                <h2 class="section-title">Welcome to ama Café</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="lead">Nestled in the heart of Berlin Mitte, ama Café offers a contemporary escape where industrial chic meets warm hospitality.</p>
+                    <p>Our café features a stunning modern interior with copper accents, concrete floors, and carefully curated lighting that creates the perfect ambiance for your morning coffee, lunch meeting, or afternoon break.</p>
+                    <p>We pride ourselves on serving expertly crafted coffee, fresh bagels with creative toppings, delicious avocado toast, homemade cheesecakes, and seasonal specialties including authentic Flammkuchen.</p>
                     <div class="about-features">
-                        <div class="feature-item">
-                            <div class="feature-icon">☕</div>
-                            <h3>Artisan Coffee</h3>
-                            <p>Premium coffee creations crafted by skilled baristas</p>
+                        <div class="feature">
+                            <span class="feature-icon">☕</span>
+                            <h3>Premium Coffee</h3>
+                            <p>Expertly crafted espresso drinks</p>
                         </div>
-                        <div class="feature-item">
-                            <div class="feature-icon">🥯</div>
+                        <div class="feature">
+                            <span class="feature-icon">🥯</span>
                             <h3>Fresh Bagels</h3>
-                            <p>Large selection of delicious bagels & breakfast variations</p>
+                            <p>Made daily with quality ingredients</p>
                         </div>
-                        <div class="feature-item">
-                            <div class="feature-icon">🎉</div>
-                            <h3>Event Space</h3>
-                            <p>Perfect venue for parties, conferences & photo shoots</p>
+                        <div class="feature">
+                            <span class="feature-icon">🥑</span>
+                            <h3>Healthy Options</h3>
+                            <p>Vegetarian & vegan friendly</p>
                         </div>
                     </div>
-                    <div class="about-hours">
-                        <h3>Opening Hours</h3>
-                        <p><strong>Monday - Saturday:</strong> 8:00 AM - 6:00 PM</p>
-                        <p><strong>Sunday:</strong> Closed</p>
+                    <div class="about-info">
+                        <div class="info-item">
+                            <strong>Hours:</strong>
+                            <p>Mon-Fri: 8:00 AM - 6:00 PM<br>Sat: 9:00 AM - 6:00 PM<br>Sun: 9:00 AM - 6:00 PM</p>
+                        </div>
+                        <div class="info-item">
+                            <strong>Price Range:</strong>
+                            <p>€10-€20 per person</p>
+                        </div>
                     </div>
                 </div>
-                <div class="about-image">
-                    <img src="images/vibe_1.jpg" alt="ama Café Interior" loading="lazy">
+                <div class="about-images">
+                    <div class="about-image-grid">
+                        <img src="images/vibe_2.jpg" alt="ama Café interior" loading="lazy">
+                        <img src="images/vibe_3.jpg" alt="Cozy seating area" loading="lazy">
+                    </div>
                 </div>
             </div>
         </div>
@@ -105,99 +102,102 @@
     <!-- Menu Section -->
     <section id="menu" class="menu">
         <div class="container">
-            <h2 class="section-title">Our Menu</h2>
-            <div class="title-underline"></div>
-            <p class="section-subtitle">Discover our carefully crafted selection of coffee, bagels, and seasonal specialties</p>
-
-            <div class="menu-categories">
-                <button class="menu-tab active" data-category="all">All</button>
-                <button class="menu-tab" data-category="coffee">Coffee</button>
-                <button class="menu-tab" data-category="food">Food</button>
-                <button class="menu-tab" data-category="drinks">Drinks</button>
-                <button class="menu-tab" data-category="desserts">Desserts</button>
+            <div class="section-header">
+                <span class="section-label">Taste</span>
+                <h2 class="section-title">Our Menu</h2>
             </div>
-
+            <div class="menu-categories">
+                <button class="category-btn active" data-category="all">All</button>
+                <button class="category-btn" data-category="coffee">Coffee & Drinks</button>
+                <button class="category-btn" data-category="breakfast">Breakfast & Brunch</button>
+                <button class="category-btn" data-category="lunch">Lunch</button>
+                <button class="category-btn" data-category="desserts">Desserts</button>
+            </div>
             <div class="menu-grid">
-                <!-- Coffee -->
+                <!-- Coffee Items -->
                 <div class="menu-item" data-category="coffee">
                     <div class="menu-item-image">
                         <img src="images/cappuccino_1.jpg" alt="Cappuccino" loading="lazy">
                     </div>
                     <div class="menu-item-content">
                         <h3>Cappuccino</h3>
-                        <p>Classic Italian coffee with perfectly steamed milk</p>
+                        <p>Rich espresso with velvety steamed milk</p>
                     </div>
                 </div>
-
-                <div class="menu-item" data-category="coffee">
-                    <div class="menu-item-image">
-                        <img src="images/coffee_1.jpg" alt="Espresso" loading="lazy">
-                    </div>
-                    <div class="menu-item-content">
-                        <h3>Espresso</h3>
-                        <p>Rich and intense single or double shot</p>
-                    </div>
-                </div>
-
                 <div class="menu-item" data-category="coffee">
                     <div class="menu-item-image">
                         <img src="images/iced_coffee_1.jpg" alt="Iced Coffee" loading="lazy">
                     </div>
                     <div class="menu-item-content">
                         <h3>Iced Coffee</h3>
-                        <p>Refreshing cold brew for warm days</p>
+                        <p>Refreshing cold brew perfection</p>
                     </div>
                 </div>
-
-                <!-- Food -->
-                <div class="menu-item" data-category="food">
-                    <div class="menu-item-image">
-                        <img src="images/bagel_1.jpg" alt="Fresh Bagels" loading="lazy">
-                    </div>
-                    <div class="menu-item-content">
-                        <h3>Artisan Bagels</h3>
-                        <p>Large selection with various toppings and spreads</p>
-                    </div>
-                </div>
-
-                <div class="menu-item" data-category="food">
-                    <div class="menu-item-image">
-                        <img src="images/avocado_toast_1.jpg" alt="Avocado Toast" loading="lazy">
-                    </div>
-                    <div class="menu-item-content">
-                        <h3>Avocado Toast</h3>
-                        <p>Fresh avocado on toasted sourdough with seasonings</p>
-                    </div>
-                </div>
-
-                <div class="menu-item" data-category="food">
-                    <div class="menu-item-image">
-                        <img src="images/flammekueche_1.jpg" alt="Flammkuchen" loading="lazy">
-                    </div>
-                    <div class="menu-item-content">
-                        <h3>Flammkuchen</h3>
-                        <p>Traditional Alsatian tarte flambée</p>
-                    </div>
-                </div>
-
-                <!-- Drinks -->
-                <div class="menu-item" data-category="drinks">
+                <div class="menu-item" data-category="coffee">
                     <div class="menu-item-image">
                         <img src="images/juice_1.jpg" alt="Fresh Juice" loading="lazy">
                     </div>
                     <div class="menu-item-content">
                         <h3>Fresh Juices</h3>
-                        <p>Daily fresh pressed fruit and vegetable juices</p>
+                        <p>Daily squeezed orange and seasonal juices</p>
                     </div>
                 </div>
-
-                <div class="menu-item" data-category="drinks">
+                <div class="menu-item" data-category="coffee">
                     <div class="menu-item-image">
                         <img src="images/mojito_1.jpg" alt="Mojito" loading="lazy">
                     </div>
                     <div class="menu-item-content">
                         <h3>Mojito</h3>
-                        <p>Refreshing mint and lime cocktail</p>
+                        <p>Refreshing mint cocktail</p>
+                    </div>
+                </div>
+
+                <!-- Breakfast Items -->
+                <div class="menu-item" data-category="breakfast">
+                    <div class="menu-item-image">
+                        <img src="images/avocado_toast_1.jpg" alt="Avocado Toast" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Avocado Toast</h3>
+                        <p>Fresh avocado on artisan bread with premium toppings</p>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="breakfast">
+                    <div class="menu-item-image">
+                        <img src="images/bagel_1.jpg" alt="Bagel" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Signature Bagels</h3>
+                        <p>Fresh bagels with cream cheese, salmon, and vegetables</p>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="breakfast">
+                    <div class="menu-item-image">
+                        <img src="images/bagel_4.jpg" alt="Breakfast Bagel" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Breakfast Bagel</h3>
+                        <p>Eggs, cheese, and your choice of toppings</p>
+                    </div>
+                </div>
+
+                <!-- Lunch Items -->
+                <div class="menu-item" data-category="lunch">
+                    <div class="menu-item-image">
+                        <img src="images/flammekueche_1.jpg" alt="Flammkuchen" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Flammkuchen</h3>
+                        <p>Authentic Alsatian flatbread with various toppings</p>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="lunch">
+                    <div class="menu-item-image">
+                        <img src="images/bagel_8.jpg" alt="Savory Bagel" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Lunch Bagels</h3>
+                        <p>Hearty bagel sandwiches with gourmet fillings</p>
                     </div>
                 </div>
 
@@ -208,14 +208,22 @@
                     </div>
                     <div class="menu-item-content">
                         <h3>Cheesecake</h3>
-                        <p>Creamy homemade cheesecake with seasonal toppings</p>
+                        <p>Homemade creamy cheesecake</p>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="desserts">
+                    <div class="menu-item-image">
+                        <img src="images/cheesecake_4.jpg" alt="Berry Cheesecake" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Berry Cheesecake</h3>
+                        <p>Seasonal berry topped cheesecake</p>
                     </div>
                 </div>
             </div>
-
             <div class="menu-note">
-                <p>We also offer changing monthly specials. Visit us to discover our current seasonal creations!</p>
-                <a href="https://amagastro.de" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View Full Menu</a>
+                <p>We offer vegetarian and vegan options. Monthly specials available. Ask our staff for today's special!</p>
+                <a href="https://www.amagastro.de" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View Full Menu Online</a>
             </div>
         </div>
     </section>
@@ -223,89 +231,58 @@
     <!-- Gallery Section -->
     <section id="gallery" class="gallery">
         <div class="container">
-            <h2 class="section-title">Gallery</h2>
-            <div class="title-underline"></div>
-            <p class="section-subtitle">Experience the ama Café atmosphere</p>
-
+            <div class="section-header">
+                <span class="section-label">Experience</span>
+                <h2 class="section-title">Our Gallery</h2>
+            </div>
             <div class="gallery-grid">
                 <div class="gallery-item">
-                    <img src="images/vibe_1.jpg" alt="Cafe Interior 1" loading="lazy">
-                </div>
-                <div class="gallery-item">
-                    <img src="images/vibe_2.jpg" alt="Cafe Interior 2" loading="lazy">
-                </div>
-                <div class="gallery-item">
-                    <img src="images/cappuccino_2.jpg" alt="Coffee Art" loading="lazy">
-                </div>
-                <div class="gallery-item">
-                    <img src="images/bagel_2.jpg" alt="Fresh Bagel" loading="lazy">
-                </div>
-                <div class="gallery-item">
-                    <img src="images/vibe_3.jpg" alt="Cafe Seating" loading="lazy">
-                </div>
-                <div class="gallery-item">
-                    <img src="images/food_drink_1.jpg" alt="Food and Drinks" loading="lazy">
-                </div>
-                <div class="gallery-item">
-                    <img src="images/iced_coffee_2.jpg" alt="Iced Coffee" loading="lazy">
-                </div>
-                <div class="gallery-item">
-                    <img src="images/vibe_4.jpg" alt="Cafe Ambiance" loading="lazy">
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Location Section -->
-    <section id="location" class="location">
-        <div class="container">
-            <h2 class="section-title">Find Us</h2>
-            <div class="title-underline"></div>
-            <div class="location-grid">
-                <div class="location-info">
-                    <h3>Visit ama Café</h3>
-                    <div class="location-details">
-                        <div class="location-item">
-                            <strong>Address:</strong>
-                            <p>Dorotheenstraße 83<br>10117 Berlin<br>Germany</p>
-                        </div>
-                        <div class="location-item">
-                            <strong>Phone:</strong>
-                            <p><a href="tel:+493020644444">+49 30 20644444</a></p>
-                        </div>
-                        <div class="location-item">
-                            <strong>Email:</strong>
-                            <p><a href="mailto:amacafeberlin@gmail.com">amacafeberlin@gmail.com</a></p>
-                        </div>
-                        <div class="location-item">
-                            <strong>Opening Hours:</strong>
-                            <p>Monday - Saturday: 8:00 AM - 6:00 PM<br>Sunday: Closed</p>
-                        </div>
-                        <div class="location-item">
-                            <strong>Features:</strong>
-                            <p>Free WiFi • Outdoor Terrace • Event Space</p>
-                        </div>
-                    </div>
-                    <div class="location-landmarks">
-                        <p>Located near Berlin's iconic landmarks:</p>
-                        <ul>
-                            <li>Reichstag Building</li>
-                            <li>Brandenburg Gate</li>
-                            <li>Museum Island</li>
-                        </ul>
+                    <img src="images/vibe_1.jpg" alt="ama Café atmosphere" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Our Space</span>
                     </div>
                 </div>
-                <div class="location-map">
-                    <iframe
-                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2427.6441823791477!2d13.378984776775975!3d52.51852097205354!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47a851d3e3e3e3e3%3A0x3e3e3e3e3e3e3e3e!2sDorotheenstra%C3%9Fe%2083%2C%2010117%20Berlin%2C%20Germany!5e0!3m2!1sen!2sus!4v1234567890123!5m2!1sen!2sus"
-                        width="100%"
-                        height="450"
-                        style="border:0;"
-                        allowfullscreen=""
-                        loading="lazy"
-                        referrerpolicy="no-referrer-when-downgrade"
-                        title="ama Café Location">
-                    </iframe>
+                <div class="gallery-item">
+                    <img src="images/vibe_5.jpg" alt="Interior design" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Modern Interior</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/coffee_2.jpg" alt="Coffee art" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Coffee Art</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/bagel_5.jpg" alt="Fresh bagels" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Fresh Food</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/avocado_toast_5.jpg" alt="Avocado toast" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Healthy Choices</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/flammekueche_5.jpg" alt="Flammkuchen" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Signature Dishes</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/vibe_4.jpg" alt="Cozy corner" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Cozy Atmosphere</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/food_drink_3.jpg" alt="Food and drinks" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Perfect Pairings</span>
+                    </div>
                 </div>
             </div>
         </div>
@@ -314,13 +291,67 @@
     <!-- Contact Section -->
     <section id="contact" class="contact">
         <div class="container">
-            <h2 class="section-title">Get in Touch</h2>
-            <div class="title-underline"></div>
-            <p class="section-subtitle">Have questions or want to book our space for your event? Reach out to us!</p>
-
-            <div class="contact-grid">
-                <div class="contact-form-container">
-                    <form id="contactForm" class="contact-form">
+            <div class="section-header">
+                <span class="section-label">Visit</span>
+                <h2 class="section-title">Find Us</h2>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">📍</div>
+                        <h3>Location</h3>
+                        <p>Dorotheenstraße 83<br>10117 Berlin<br>Germany</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">📞</div>
+                        <h3>Phone</h3>
+                        <p><a href="tel:+493020644444">+49 30 20644444</a></p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">🌐</div>
+                        <h3>Website</h3>
+                        <p><a href="https://www.amagastro.de" target="_blank" rel="noopener noreferrer">amagastro.de</a></p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">⏰</div>
+                        <h3>Hours</h3>
+                        <p>Monday - Friday: 8:00 AM - 6:00 PM<br>
+                           Saturday: 9:00 AM - 6:00 PM<br>
+                           Sunday: 9:00 AM - 6:00 PM</p>
+                    </div>
+                    <div class="social-links">
+                        <h3>Follow Us</h3>
+                        <div class="social-icons">
+                            <a href="https://www.instagram.com/ama.aroma/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                                </svg>
+                            </a>
+                            <a href="https://www.facebook.com/amaschmeckt/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-map">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2427.6876985989324!2d13.387778776927089!3d52.51956397981456!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47a851dc4c4e7a4f%3A0x5b6f8f8f8f8f8f8f!2sDorotheenstra%C3%9Fe%2083%2C%2010117%20Berlin%2C%20Germany!5e0!3m2!1sen!2sus!4v1234567890123!5m2!1sen!2sus"
+                        width="100%"
+                        height="450"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="ama Café location on Google Maps">
+                    </iframe>
+                </div>
+            </div>
+            <div class="contact-form-section">
+                <h3>Send Us a Message</h3>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-row">
                         <div class="form-group">
                             <label for="name">Name *</label>
                             <input type="text" id="name" name="name" required>
@@ -329,53 +360,17 @@
                             <label for="email">Email *</label>
                             <input type="email" id="email" name="email" required>
                         </div>
-                        <div class="form-group">
-                            <label for="phone">Phone</label>
-                            <input type="tel" id="phone" name="phone">
-                        </div>
-                        <div class="form-group">
-                            <label for="subject">Subject *</label>
-                            <select id="subject" name="subject" required>
-                                <option value="">Select a subject</option>
-                                <option value="general">General Inquiry</option>
-                                <option value="event">Event Booking</option>
-                                <option value="catering">Catering</option>
-                                <option value="feedback">Feedback</option>
-                            </select>
-                        </div>
-                        <div class="form-group">
-                            <label for="message">Message *</label>
-                            <textarea id="message" name="message" rows="5" required></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-primary">Send Message</button>
-                    </form>
-                    <div id="formMessage" class="form-message"></div>
-                </div>
-                <div class="contact-info-card">
-                    <h3>Event Space</h3>
-                    <p>Our beautiful venue is perfect for:</p>
-                    <ul>
-                        <li>Birthday Parties</li>
-                        <li>Corporate Conferences</li>
-                        <li>Receptions</li>
-                        <li>Film & Photo Shoots</li>
-                        <li>Private Events</li>
-                    </ul>
-                    <p class="contact-cta">Contact us to discuss your event needs and availability.</p>
-
-                    <div class="social-links">
-                        <h4>Follow Us</h4>
-                        <a href="https://www.instagram.com/ama.aroma/" target="_blank" rel="noopener noreferrer" class="social-link">
-                            Instagram
-                        </a>
-                        <a href="https://www.facebook.com/amaschmeckt/" target="_blank" rel="noopener noreferrer" class="social-link">
-                            Facebook
-                        </a>
-                        <a href="https://amagastro.de" target="_blank" rel="noopener noreferrer" class="social-link">
-                            Website
-                        </a>
                     </div>
-                </div>
+                    <div class="form-group">
+                        <label for="phone">Phone</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
             </div>
         </div>
     </section>
@@ -386,26 +381,28 @@
             <div class="footer-content">
                 <div class="footer-section">
                     <h3>ama Café</h3>
-                    <p>Coffee Lounge & Event Space<br>in the heart of Berlin</p>
+                    <p>Experience the perfect blend of modern design and traditional hospitality in the heart of Berlin.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
                 </div>
                 <div class="footer-section">
                     <h4>Contact</h4>
                     <p>Dorotheenstraße 83<br>10117 Berlin, Germany</p>
                     <p>Phone: <a href="tel:+493020644444">+49 30 20644444</a></p>
-                    <p>Email: <a href="mailto:amacafeberlin@gmail.com">amacafeberlin@gmail.com</a></p>
+                    <p>Web: <a href="https://www.amagastro.de" target="_blank" rel="noopener noreferrer">amagastro.de</a></p>
                 </div>
                 <div class="footer-section">
                     <h4>Hours</h4>
-                    <p>Monday - Saturday:<br>8:00 AM - 6:00 PM</p>
-                    <p>Sunday: Closed</p>
-                </div>
-                <div class="footer-section">
-                    <h4>Follow Us</h4>
-                    <div class="footer-social">
-                        <a href="https://www.instagram.com/ama.aroma/" target="_blank" rel="noopener noreferrer">Instagram</a>
-                        <a href="https://www.facebook.com/amaschmeckt/" target="_blank" rel="noopener noreferrer">Facebook</a>
-                        <a href="https://amagastro.de" target="_blank" rel="noopener noreferrer">Website</a>
-                    </div>
+                    <p>Mon-Fri: 8:00 AM - 6:00 PM<br>
+                       Sat-Sun: 9:00 AM - 6:00 PM</p>
                 </div>
             </div>
             <div class="footer-bottom">
